@@ -1,0 +1,10 @@
+{
+  "id": "lowpoint-sales-goal",
+  "name": "Lowpoint Sales Goal",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Work back from a revenue goal to the deals, proposals, calls and leads you need per month and per week, with conversion rates per stage.",
+  "author": "Machine Bout",
+  "authorUrl": "https://github.com/machinebout",
+  "isDesktopOnly": false
+}
